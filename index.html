@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфоліо Бабича Антона Руслановича — навчальний проєкт з фронтенд-розробки.">
+  <meta name="theme-color" content="#10131c">
+  <title>Антон Бабич — портфоліо</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Антон Бабич — на початок">AB<span>.</span></a>
+    <nav aria-label="Основна навігація">
+      <a href="#about">Про мене</a>
+      <a href="#skills">Навички</a>
+      <a href="#work">Досвід</a>
+      <a href="#contact">Контакт</a>
+    </nav>
+    <a class="header-cta" href="#contact">Зв’язатися <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Студент · ІПЗ-33</p>
+        <h1 id="hero-title">Привіт, я<br><span>Антон Бабич.</span></h1>
+        <p class="hero-lead"><span id="typed-greeting" aria-live="polite"></span><span class="cursor" aria-hidden="true">|</span></p>
+        <p class="hero-description">Студент, який вивчає розробку програмних систем і створює зрозумілі, доступні та адаптивні вебінтерфейси.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Переглянути портфоліо <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#about">Дізнатися більше <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta"><span>Навчаюся й розвиваюся</span><span>Київ, Україна</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Профіль Антона Бабича">
+        <div class="portrait-frame">
+          <div class="portrait-placeholder" role="img" aria-label="Тимчасовий макет фотографії Антона Бабича">
+            <span>AB</span>
+            <small>Фото буде додано</small>
+          </div>
+          <div class="portrait-label"><span class="label-mark">✳</span><span>Знайомство<br>з моїм світом</span></div>
+        </div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="sparkle sparkle-one" aria-hidden="true">✳</span><span class="sparkle sparkle-two" aria-hidden="true">✦</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Гортайте далі</a>
+    </section>
+
+    <section class="about section-wrap section-block" id="about" aria-labelledby="about-title">
+      <div class="section-heading"><p class="eyebrow">01 / Коротко про мене</p><h2 id="about-title">Цікавість — мій<br><span>головний інструмент.</span></h2></div>
+      <div class="about-content">
+        <p class="about-intro">Мене звати Антон. Я навчаюся в групі ІПЗ-33 та досліджую, як ідеї перетворюються на зручні цифрові продукти.</p>
+        <p>Зараз зосереджуюся на основах фронтенд-розробки: семантичній HTML-розмітці, стилізації CSS і взаємодії з користувачем за допомогою JavaScript. Для мене важливо, щоб сторінка була не лише виразною, а й логічною та доступною.</p>
+        <div class="interest-row"><span class="interest-title">Мої інтереси</span><div class="chips"><span>Вебтехнології</span><span>Інтерфейси</span><span>Самонавчання</span></div></div>
+      </div>
+    </section>
+
+    <section class="skills section-wrap section-block" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading"><p class="eyebrow">02 / Мій інструментарій</p><h2 id="skills-title">Знання, які<br><span>перетворюю на практику.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card" data-searchable><span class="card-index">01</span><div class="skill-icon" aria-hidden="true">&lt;/&gt;</div><h3>HTML</h3><p>Семантична структура, доступність, форми та змістовна розмітка сторінок.</p><span class="skill-tag">Структура</span></article>
+        <article class="skill-card" data-searchable><span class="card-index">02</span><div class="skill-icon" aria-hidden="true">✳</div><h3>CSS</h3><p>Адаптивні макети, Flexbox, типографіка, анімації та візуальна ієрархія.</p><span class="skill-tag">Візуальна мова</span></article>
+        <article class="skill-card" data-searchable><span class="card-index">03</span><div class="skill-icon" aria-hidden="true">{ }</div><h3>JavaScript</h3><p>Основи DOM, обробка подій і невеликі інтерактивні сценарії для інтерфейсів.</p><span class="skill-tag">Інтерактивність</span></article>
+      </div>
+    </section>
+
+    <section class="work section-wrap section-block" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><p class="eyebrow">03 / Навчальний досвід</p><h2 id="work-title">Від навчання<br><span>до власних проєктів.</span></h2></div>
+      <article class="project-card" data-searchable>
+        <div class="project-topline"><span>01 — Навчальний проєкт</span><span>2026</span></div>
+        <div class="project-body"><div><h3>Персональне портфоліо</h3><p>Односторінковий сайт-портфоліо, створений як практична робота з фронтенд-розробки. Проєкт поєднує семантичну розмітку, адаптивний дизайн і базову взаємодію з DOM.</p></div><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+        <div class="project-footer"><span>Роль: дизайн та розробка</span><a href="#contact" aria-label="Перейти до контактної форми">Обговорити проєкт <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <div class="learning-table-wrap">
+        <h3 class="table-title">Зараз вивчаю</h3>
+        <table><caption class="visually-hidden">Теми та практичні навички, які опановую</caption><thead><tr><th scope="col">Напрям</th><th scope="col">Що практикую</th><th scope="col">Статус</th></tr></thead><tbody><tr><td>HTML</td><td>Семантика й доступність</td><td><span class="table-status">Вивчаю</span></td></tr><tr><td>CSS</td><td>Адаптивність і композиція</td><td><span class="table-status">Практикую</span></td></tr><tr><td>JavaScript</td><td>DOM та події</td><td><span class="table-status">Розвиваю</span></td></tr></tbody></table>
+      </div>
+    </section>
+
+    <section class="contact section-wrap section-block" id="contact" aria-labelledby="contact-title">
+      <div class="contact-copy"><p class="eyebrow">04 / Будьмо на зв’язку</p><h2 id="contact-title">Є ідея?<br><span>Напишіть мені.</span></h2><p>Залиште повідомлення у формі — зараз вона працює як демонстрація інтерфейсу й не надсилає дані на сервер.</p><a class="contact-email" href="mailto:?subject=Вітаю%2C%20Антоне">Відкрити поштовий клієнт <span aria-hidden="true">↗</span></a></div>
+      <form class="contact-form" id="contact-form">
+        <div class="form-row"><label for="name">Ваше ім’я</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Наприклад, Олена" required></div>
+        <div class="form-row"><label for="email">Електронна пошта</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required></div>
+        <div class="form-row"><label for="message">Повідомлення</label><textarea id="message" name="message" rows="4" placeholder="Розкажіть, що у вас на думці…" required></textarea></div>
+        <button class="button button-primary submit-button" type="submit">Перевірити форму <span aria-hidden="true">↗</span></button>
+        <p class="form-note" id="form-status" aria-live="polite">Усі поля обов’язкові. Дані залишаються у вашому браузері.</p>
+      </form>
+    </section>
+
+    <section class="search-section section-wrap" aria-labelledby="search-title">
+      <div><p class="eyebrow">Швидка навігація</p><h2 id="search-title">Шукаєте щось конкретне?</h2></div>
+      <label class="search-box"><span class="visually-hidden">Пошук у портфоліо</span><span aria-hidden="true">⌕</span><input id="portfolio-search" type="search" placeholder="Наприклад, JavaScript" autocomplete="off"><kbd>Enter</kbd></label>
+      <p class="search-status" id="search-status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap"><a class="wordmark" href="#home">AB<span>.</span></a><p>Зроблено з цікавістю до вебу · 2026</p><a href="#home">На початок ↑</a></footer>
+</body>
+</html>
