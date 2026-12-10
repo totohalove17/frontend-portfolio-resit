@@ -1,0 +1,41 @@
+.personal-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 28px;
+  padding: 19px 21px;
+  background: linear-gradient(110deg, #c5f27712, transparent 90%);
+  border-left: 2px solid var(--accent);
+}
+
+.note-mark {
+  color: var(--accent);
+  font-size: 1.35rem;
+  line-height: 1.4;
+}
+
+.personal-note p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.personal-note strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.interest-row {
+  align-items: flex-start;
+}
+
+.interest-title {
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .interest-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
